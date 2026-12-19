@@ -1,0 +1,287 @@
+<!DOCTYPE html><html><head>
+  <!--
+    If you are serving your web app in a path other than the root, change the
+    href value below to reflect the base path you are serving from.
+
+    The path provided below has to start and end with a slash "/" in order for
+    it to work correctly.
+
+    For more details:
+    * https://developer.mozilla.org/en-US/docs/Web/HTML/Element/base
+
+    This is a placeholder for base href that will be replaced by the value of
+    the `--base-href` argument provided to `flutter build`.
+  -->
+  <base href="/gnr8-demo/">
+
+  <meta charset="UTF-8">
+  <meta content="IE=Edge" http-equiv="X-UA-Compatible">
+  <meta name="description" content="GNR8 trading app demo">
+
+  <!--
+    Uncomment the tag below to lay the app out underneath the parts of the
+    screen that the device obstructs, such as a display cutout, the rounded
+    corners of the screen, or a home indicator.
+
+    Without it, the browser keeps the app clear of them, and `SafeArea` and
+    `MediaQuery.paddingOf` report no padding. With it, the app covers the whole
+    screen, and it is up to the app to keep its own content out of the way,
+    which is what `SafeArea` is for.
+  -->
+  <!-- <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover"> -->
+
+  <!-- iOS meta tags & icons -->
+  <meta name="mobile-web-app-capable" content="yes">
+  <!-- "default" lets iOS colour the status bar from theme-color, which the
+       app updates per screen, and pick dark or light text to match. -->
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="GNR8">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="favicon.png">
+
+  <title>GNR8</title>
+  <link rel="manifest" href="manifest.json">
+  
+  
+  <meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" name="viewport">
+  
+  
+  
+  
+  
+  
+  
+  
+  <style id="splash-screen-style">
+    html {
+      height: 100%
+    }
+
+    body {
+      margin: 0;
+      min-height: 100%;
+      background-color: #1A0A5F;
+      background-image: url("splash/img/light-background.png");
+      background-size: 100% 100%;
+    }
+
+    .center {
+      margin: 0;
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      -ms-transform: translate(-50%, -50%);
+      transform: translate(-50%, -50%);
+    }
+
+    .contain {
+      display:block;
+      width:100%; height:100%;
+      object-fit: contain;
+    }
+
+    .stretch {
+      display:block;
+      width:100%; height:100%;
+    }
+
+    .cover {
+      display:block;
+      width:100%; height:100%;
+      object-fit: cover;
+    }
+
+    .bottom {
+      position: absolute;
+      bottom: 0;
+      left: 50%;
+      -ms-transform: translate(-50%, 0);
+      transform: translate(-50%, 0);
+    }
+
+    .bottomLeft {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+    }
+
+    .bottomRight {
+      position: absolute;
+      bottom: 0;
+      right: 0;
+    }
+  </style>
+  <script id="splash-screen-script">
+    function removeSplashFromWeb() {
+      document.getElementById("splash")?.remove();
+      document.getElementById("splash-branding")?.remove();
+      document.body.style.backgroundImage = "none";
+    }
+  </script>
+
+  <!-- Status bar colour. iOS 26 no longer reads theme-color: it colours the
+       status bar from the page background. Flutter writes each screen's
+       statusBarColor into theme-color, so copy it onto html/body as well. -->
+  <script id="gnr8-status-bar">
+    (function () {
+      function apply() {
+        var m = document.querySelector('meta[name="theme-color"]');
+        if (!m || !m.content || !document.body) return;
+        document.documentElement.style.backgroundColor = m.content;
+        document.body.style.backgroundColor = m.content;
+      }
+      new MutationObserver(apply).observe(document.head, {
+        subtree: true, childList: true, attributes: true, attributeFilter: ['content'],
+      });
+      document.addEventListener('DOMContentLoaded', apply);
+    })();
+  </script>
+
+  <!-- The AI orb's video is an HTML <video> laid over the app: let taps go
+       through it to Flutter so the orb opens the assistant. -->
+  <style id="gnr8-platform-views">
+    flt-platform-view, flt-platform-view video { pointer-events: none; }
+  </style>
+
+  <!-- GNR8 demo: always load the latest deploy. 20261219132736 is replaced by tool/deploy_web.sh. -->
+  <script id="gnr8-update-check">
+    (function () {
+      var DEPLOY = '20261219132736';
+      if (DEPLOY.indexOf('__') === 0) return; // local builds
+      function check() {
+        fetch('deploy.json?t=' + Date.now(), { cache: 'no-store' })
+          .then(function (r) { return r.ok ? r.json() : null; })
+          .then(function (d) {
+            if (!d || !d.id || d.id === DEPLOY) return;
+            // Already tried this deploy (e.g. a CDN still serving the old page): don't loop.
+            if (new URL(location.href).searchParams.get('v') === d.id) return;
+            var done = function () {
+              var u = new URL(location.href);
+              u.searchParams.set('v', d.id);
+              location.replace(u.toString());
+            };
+            var jobs = [];
+            if ('serviceWorker' in navigator) jobs.push(navigator.serviceWorker.getRegistrations()
+              .then(function (rs) { return Promise.all(rs.map(function (r) { return r.unregister(); })); }));
+            if (window.caches) jobs.push(caches.keys()
+              .then(function (ks) { return Promise.all(ks.map(function (k) { return caches.delete(k); })); }));
+            Promise.all(jobs).then(done, done);
+          })
+          .catch(function () {});
+      }
+      check();
+      // Home Screen apps resume instead of reloading: check again when shown.
+      document.addEventListener('visibilitychange', function () { if (!document.hidden) check(); });
+      window.addEventListener('pageshow', function (e) { if (e.persisted) check(); });
+    })();
+  </script>
+
+  <style id="gnr8-install-style">
+    #gnr8-install { position: fixed; left: 12px; right: 12px; bottom: calc(12px + env(safe-area-inset-bottom));
+      z-index: 2147483647; display: none; justify-content: center; pointer-events: none;
+      font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; }
+    #gnr8-install.show { display: flex; }
+    #gnr8-install .card { pointer-events: auto; width: 100%; max-width: 420px; box-sizing: border-box;
+      background: #FFFFFF; color: #080D11; border: 1px solid #D6DBE0; border-radius: 24px; padding: 16px;
+      box-shadow: 0 12px 32px rgba(0,0,0,.24); animation: gnr8-up .28s cubic-bezier(.215,.61,.355,1); }
+    @keyframes gnr8-up { from { transform: translateY(24px); opacity: 0 } to { transform: none; opacity: 1 } }
+    #gnr8-install .row { display: flex; align-items: center; gap: 12px; }
+    #gnr8-install img { width: 48px; height: 48px; border-radius: 12px; flex: none; }
+    #gnr8-install .txt { flex: 1; min-width: 0; }
+    #gnr8-install .title { font-size: 16px; font-weight: 500; margin: 0 0 2px; }
+    #gnr8-install .sub { font-size: 12px; color: #5E646A; margin: 0; }
+    #gnr8-install .x { background: none; border: 0; color: #5E646A; font-size: 22px; line-height: 1;
+      padding: 4px 6px; cursor: pointer; align-self: flex-start; }
+    #gnr8-install .add { margin-top: 12px; width: 100%; height: 44px; border: 0; border-radius: 16px;
+      background: #15065A; color: #FFFFFF; font: inherit; font-size: 14px; font-weight: 500; cursor: pointer; }
+    #gnr8-install .steps { display: none; margin: 12px 0 0; padding: 12px; border-radius: 16px;
+      background: #EFF2F5; font-size: 14px; line-height: 1.45; }
+    #gnr8-install.steps-open .steps { display: block; }
+    #gnr8-install .steps b { font-weight: 500; }
+    #gnr8-install .share { display: inline-block; width: 16px; height: 16px; vertical-align: -2px; }
+    @media (prefers-color-scheme: dark) {
+      #gnr8-install .card { background: #14191E; color: #F8FAFC; border-color: #373D42; }
+      #gnr8-install .sub, #gnr8-install .x { color: #9FA6AC; }
+      #gnr8-install .add { background: #5BABFF; color: #15065A; }
+      #gnr8-install .steps { background: #292F34; }
+    }
+  </style>
+</head>
+<body>
+  <picture id="splash">
+      <source srcset="splash/img/light-1x.png 1x, splash/img/light-2x.png 2x, splash/img/light-3x.png 3x, splash/img/light-4x.png 4x" media="(prefers-color-scheme: light)">
+      <source srcset="splash/img/dark-1x.png 1x, splash/img/dark-2x.png 2x, splash/img/dark-3x.png 3x, splash/img/dark-4x.png 4x" media="(prefers-color-scheme: dark)">
+      <img class="center" aria-hidden="true" src="splash/img/light-1x.png" alt="">
+  </picture>
+  
+  
+  
+  
+  
+  <!--
+    You can customize the "flutter_bootstrap.js" script.
+    This is useful to provide a custom configuration to the Flutter loader
+    or to give the user feedback during the initialization process.
+
+    For more details:
+    * https://docs.flutter.dev/platform-integration/web/initialization
+  -->
+
+  <!-- GNR8 demo: "Add to Home Screen" card -->
+  <div id="gnr8-install" role="dialog" aria-label="Add GNR8 to your Home Screen">
+    <div class="card">
+      <div class="row">
+        <img src="icons/apple-touch-icon.png" alt="">
+        <div class="txt">
+          <p class="title">Add GNR8 to your Home Screen</p>
+          <p class="sub">Open it like an app. It updates itself every time you open it.</p>
+        </div>
+        <button class="x" type="button" aria-label="Close">&times;</button>
+      </div>
+      <div class="steps"></div>
+      <button class="add" type="button">Add to Home Screen</button>
+    </div>
+  </div>
+  <script id="gnr8-install-script">
+    (function () {
+      var standalone = window.matchMedia('(display-mode: standalone)').matches || navigator.standalone === true;
+      if (standalone) return;
+      var box = document.getElementById('gnr8-install');
+      var steps = box.querySelector('.steps');
+      var add = box.querySelector('.add');
+      var ua = navigator.userAgent;
+      var ios = /iPhone|iPad|iPod/.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+      var shareIcon = '<svg class="share" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M8 7l4-4 4 4M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7"/></svg>';
+      var deferred = null;
+      window.addEventListener('beforeinstallprompt', function (e) { e.preventDefault(); deferred = e; });
+      window.addEventListener('appinstalled', function () { box.classList.remove('show'); });
+
+      function showSteps() {
+        if (ios) {
+          steps.innerHTML = '1. Tap <b>Share</b> ' + shareIcon + ' in the browser toolbar (in Safari it can be under <b>&middot;&middot;&middot;</b>).<br>' +
+            '2. Scroll and tap <b>Add to Home Screen</b>.<br>3. Turn on <b>Open as Web App</b> if you see it, then tap <b>Add</b>.';
+        } else {
+          steps.innerHTML = 'Open your browser menu <b>&#8942;</b> and tap <b>Add to Home screen</b> or <b>Install app</b>.';
+        }
+        box.classList.add('steps-open');
+        add.textContent = 'Got it';
+      }
+      add.addEventListener('click', function () {
+        if (box.classList.contains('steps-open')) { box.classList.remove('show'); return; }
+        if (deferred) {
+          deferred.prompt();
+          deferred.userChoice.then(function () { deferred = null; box.classList.remove('show'); });
+        } else {
+          showSteps();
+        }
+      });
+      box.querySelector('.x').addEventListener('click', function () { box.classList.remove('show'); });
+      setTimeout(function () { box.classList.add('show'); }, 1500);
+    })();
+  </script>
+  <script src="flutter_bootstrap.js?v=20261219132736" async=""></script>
+
+
+</body></html>
