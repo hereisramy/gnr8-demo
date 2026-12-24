@@ -1,0 +1,12 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="72" height="72" viewBox="0 0 72 72" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Story ring">
+<circle cx="36" cy="36" r="34.75" stroke-width="2.5" stroke="url(#paint0_linear_0_4)"/>
+<circle cx="36" cy="36" r="34.75" stroke-width="2.5" stroke="#D6DBE0"/>
+</g>
+<defs>
+<linearGradient id="paint0_linear_0_4" x1="79.5789" y1="7.57895" x2="2.03283e-06" y2="55.8947" gradientUnits="userSpaceOnUse">
+<stop stop-color="#15065A"/>
+<stop offset="0.500947" stop-color="#5BABFF"/>
+</linearGradient>
+</defs>
+</svg>

@@ -1,0 +1,1295 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "url": "assets/AssetManifest.59fd07c4.bin",
+      "hash": "59fd07c4",
+      "size": 14978,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/AssetManifest.bin.116a06cd.json",
+      "hash": "116a06cd",
+      "size": 19974,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/FontManifest.dd94fc0e.json",
+      "hash": "dd94fc0e",
+      "size": 862,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/NOTICES.ba5f5854",
+      "hash": "ba5f5854",
+      "size": 1407111,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/ai/card_chapter.fac725f0.png",
+      "hash": "fac725f0",
+      "size": 106638,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/ai/explore.1279de9e.svg",
+      "hash": "1279de9e",
+      "size": 1075,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/ai/history.5bf5c3be.svg",
+      "hash": "5bf5c3be",
+      "size": 1465,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/ai/ideas.55059a21.svg",
+      "hash": "55059a21",
+      "size": 644,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/ai/portfolio.6a0d63a7.svg",
+      "hash": "6a0d63a7",
+      "size": 895,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/ai/send.8909bd65.svg",
+      "hash": "8909bd65",
+      "size": 857,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/common/back.dcf93e95.svg",
+      "hash": "dcf93e95",
+      "size": 1041,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/fonts/helvetica_neue/HelveticaNeue-Bold.5e56c4c4.ttf",
+      "hash": "5e56c4c4",
+      "size": 39520,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/fonts/helvetica_neue/HelveticaNeue-Medium.7d8c3292.ttf",
+      "hash": "7d8c3292",
+      "size": 39656,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/fonts/helvetica_neue/HelveticaNeue-Regular.83f68f6a.ttf",
+      "hash": "83f68f6a",
+      "size": 41180,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/fonts/ibm_plex_sans_arabic/IBMPlexSansArabic-Bold.691e0c89.ttf",
+      "hash": "691e0c89",
+      "size": 246992,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/fonts/ibm_plex_sans_arabic/IBMPlexSansArabic-Medium.b8363ab9.ttf",
+      "hash": "b8363ab9",
+      "size": 242100,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/fonts/ibm_plex_sans_arabic/IBMPlexSansArabic-Regular.6f611412.ttf",
+      "hash": "6f611412",
+      "size": 235924,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/goals/calendar.8e30953b.svg",
+      "hash": "8e30953b",
+      "size": 5866,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/goals/camera.0b52c87f.svg",
+      "hash": "0b52c87f",
+      "size": 4922,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/goals/flow_car.3a1b36fc.svg",
+      "hash": "3a1b36fc",
+      "size": 1211,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/goals/flow_wallet.745123ec.svg",
+      "hash": "745123ec",
+      "size": 1370,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/goals/goal_car.7f722890.jpg",
+      "hash": "7f722890",
+      "size": 99659,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/goals/goal_chapter.73af0844.jpg",
+      "hash": "73af0844",
+      "size": 54165,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/goals/goal_education.8c90fd56.jpg",
+      "hash": "8c90fd56",
+      "size": 138890,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/goals/goal_plan_bg.0f055a4f.png",
+      "hash": "0f055a4f",
+      "size": 1712489,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/goals/goal_target.e325f2e7.jpg",
+      "hash": "e325f2e7",
+      "size": 52410,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/goals/goal_travel.cf92a36c.jpg",
+      "hash": "cf92a36c",
+      "size": 124151,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/goals/info.3f9629d1.svg",
+      "hash": "3f9629d1",
+      "size": 748,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/goals/info_circle.bb02d609.svg",
+      "hash": "bb02d609",
+      "size": 584,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/goals/logo_azimut.1fb5bf98.png",
+      "hash": "1fb5bf98",
+      "size": 6475,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/goals/logo_beltone.38592a05.png",
+      "hash": "38592a05",
+      "size": 9529,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/goals/refresh.d14ab850.svg",
+      "hash": "d14ab850",
+      "size": 819,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/goals/target.063c7019.svg",
+      "hash": "063c7019",
+      "size": 514,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/goals/toast_check.5b99370a.svg",
+      "hash": "5b99370a",
+      "size": 734,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/goals/warning.9cb2245d.svg",
+      "hash": "9cb2245d",
+      "size": 804,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/home/ai_orb.6ad6fc1d.mp4",
+      "hash": "6ad6fc1d",
+      "size": 491879,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/home/arrow_circle_up_right.7379032e.svg",
+      "hash": "7379032e",
+      "size": 634,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/home/bell04.b6909e02.svg",
+      "hash": "b6909e02",
+      "size": 1215,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/home/chevron_right_small.ad4d3057.svg",
+      "hash": "ad4d3057",
+      "size": 336,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/home/chevrons.be7f3752.svg",
+      "hash": "be7f3752",
+      "size": 404,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/home/eye_off.696d71b6.svg",
+      "hash": "696d71b6",
+      "size": 1068,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/home/flag_egypt_20.8d522b19.svg",
+      "hash": "8d522b19",
+      "size": 1264,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/home/flag_egypt_24.52546ae1.svg",
+      "hash": "52546ae1",
+      "size": 1262,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/home/info.e7d7f121.svg",
+      "hash": "e7d7f121",
+      "size": 786,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/home/invest_beltone_a.740c6ed6.png",
+      "hash": "740c6ed6",
+      "size": 5123,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/home/invest_beltone_b.7339ac8e.png",
+      "hash": "7339ac8e",
+      "size": 8627,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/home/invest_stocks_a.e4534901.png",
+      "hash": "e4534901",
+      "size": 9605,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/home/invest_stocks_b.b67a9f3d.png",
+      "hash": "b67a9f3d",
+      "size": 16985,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/home/live_dot.9377e597.gif",
+      "hash": "9377e597",
+      "size": 26203,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/home/logo_abuk.f4a2b1aa.png",
+      "hash": "f4a2b1aa",
+      "size": 7352,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/home/logo_comi.caede968.png",
+      "hash": "caede968",
+      "size": 7666,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/home/logo_cpme.56de28e7.png",
+      "hash": "56de28e7",
+      "size": 7883,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/home/logo_etel.1b1de6e0.png",
+      "hash": "1b1de6e0",
+      "size": 13276,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/home/logo_fwry.0c623274.png",
+      "hash": "0c623274",
+      "size": 7714,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/home/logo_hrho.ffdd40e7.png",
+      "hash": "ffdd40e7",
+      "size": 14472,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/home/logo_infi.6e077381.png",
+      "hash": "6e077381",
+      "size": 13139,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/home/logo_oras.92a8bb3b.png",
+      "hash": "92a8bb3b",
+      "size": 9019,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/home/logo_qnbe.bfaad6cf.png",
+      "hash": "bfaad6cf",
+      "size": 10111,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/home/logo_snfc_bg.f5e6bc3d.svg",
+      "hash": "f5e6bc3d",
+      "size": 228,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/home/logo_snfc_mark.7e3d39f5.svg",
+      "hash": "7e3d39f5",
+      "size": 661,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/home/logo_swdy.6b5ccc21.png",
+      "hash": "6b5ccc21",
+      "size": 9588,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/home/logo_tmgh.f926390c.png",
+      "hash": "f926390c",
+      "size": 5263,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/home/order_badge_blue.6f2646f8.svg",
+      "hash": "6f2646f8",
+      "size": 1646,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/home/order_badge_green.85fc3442.svg",
+      "hash": "85fc3442",
+      "size": 1753,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/home/order_badge_red.4d48f21f.svg",
+      "hash": "4d48f21f",
+      "size": 2193,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/home/plan_chapter.e7203f3e.jpg",
+      "hash": "e7203f3e",
+      "size": 46358,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/home/plan_chapter_bg.0f055a4f.png",
+      "hash": "0f055a4f",
+      "size": 1712489,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/home/plan_education.a6c123e4.jpg",
+      "hash": "a6c123e4",
+      "size": 120524,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/home/plan_goal.35cdab1c.jpg",
+      "hash": "35cdab1c",
+      "size": 45255,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/home/plan_icon_1.5369d3cf.svg",
+      "hash": "5369d3cf",
+      "size": 1438,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/home/plan_icon_2.ab7fd70f.svg",
+      "hash": "ab7fd70f",
+      "size": 1312,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/home/plan_icon_3.b81ed379.svg",
+      "hash": "b81ed379",
+      "size": 1641,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/home/plan_icon_4.0f01205d.svg",
+      "hash": "0f01205d",
+      "size": 1261,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/home/plan_icon_5.7b9a6b86.svg",
+      "hash": "7b9a6b86",
+      "size": 704,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/home/plan_ride.ef4ee69f.jpg",
+      "hash": "ef4ee69f",
+      "size": 84085,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/home/plan_travel.aee3a49a.png",
+      "hash": "aee3a49a",
+      "size": 1180069,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/home/prev_close.3fe995f0.svg",
+      "hash": "3fe995f0",
+      "size": 1036,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/home/section_chevron.cbee295a.svg",
+      "hash": "cbee295a",
+      "size": 341,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/home/settings04.360e3376.svg",
+      "hash": "360e3376",
+      "size": 664,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/home/story_a_blue.948b9650.png",
+      "hash": "948b9650",
+      "size": 35315,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/home/story_a_minute.752bcf3c.png",
+      "hash": "752bcf3c",
+      "size": 33722,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/home/story_a_mnt.31a37973.png",
+      "hash": "31a37973",
+      "size": 57932,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/home/story_closing.5b1738cd.png",
+      "hash": "5b1738cd",
+      "size": 14997,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/home/story_goal.5035b30b.png",
+      "hash": "5035b30b",
+      "size": 16283,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/home/story_gold_bg.a6178b12.png",
+      "hash": "a6178b12",
+      "size": 12692,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/home/story_learn.5b1738cd.png",
+      "hash": "5b1738cd",
+      "size": 14997,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/home/story_minute.bab95fcc.png",
+      "hash": "bab95fcc",
+      "size": 954250,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/home/story_mnt.b6a3a886.png",
+      "hash": "b6a3a886",
+      "size": 28255,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/home/story_picks.f32cf3f7.png",
+      "hash": "f32cf3f7",
+      "size": 28193,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/home/story_plan.f32cf3f7.png",
+      "hash": "f32cf3f7",
+      "size": 28193,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/home/story_radar.5035b30b.png",
+      "hash": "5035b30b",
+      "size": 16283,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/home/story_ring.1617c78b.svg",
+      "hash": "1617c78b",
+      "size": 515,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/home/story_ring_dim.4a29f012.svg",
+      "hash": "4a29f012",
+      "size": 594,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/home/tab_home.e6fc4838.svg",
+      "hash": "e6fc4838",
+      "size": 1673,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/home/tab_market.def0f702.svg",
+      "hash": "def0f702",
+      "size": 2369,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/home/tab_orb.6a54b555.png",
+      "hash": "6a54b555",
+      "size": 129558,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/home/tab_wallet.6829b442.svg",
+      "hash": "6829b442",
+      "size": 986,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/invest/bar_pie.5bcb146b.png",
+      "hash": "5bcb146b",
+      "size": 122299,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/invest/chevron_neat.ad4d3057.svg",
+      "hash": "ad4d3057",
+      "size": 336,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/invest/coin_arrow.d8a3af00.png",
+      "hash": "d8a3af00",
+      "size": 182704,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/invest/coins_chart.d0b28cea.png",
+      "hash": "d0b28cea",
+      "size": 184626,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/invest/doc_pie.81451691.png",
+      "hash": "81451691",
+      "size": 106451,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/invest/gold_bars.6d6bcd6f.png",
+      "hash": "6d6bcd6f",
+      "size": 83384,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/invest/plan_bg.535f394e.png",
+      "hash": "535f394e",
+      "size": 577794,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/invest/sharia.41091035.png",
+      "hash": "41091035",
+      "size": 176179,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/invest/sparkline.1f0c7452.svg",
+      "hash": "1f0c7452",
+      "size": 1917,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/invest/tab_invest.def0f702.svg",
+      "hash": "def0f702",
+      "size": 2369,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/login/delete.22c1ba1c.svg",
+      "hash": "22c1ba1c",
+      "size": 959,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/login/duo_logo.c2a130b9.svg",
+      "hash": "c2a130b9",
+      "size": 4313,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/login/duo_tagline.e99fd6c1.svg",
+      "hash": "e99fd6c1",
+      "size": 10958,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/login/face_id.8cad74d9.svg",
+      "hash": "8cad74d9",
+      "size": 907,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/login/logomark.0cb8b1a7.svg",
+      "hash": "0cb8b1a7",
+      "size": 5222,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/login/tagline.258fc494.svg",
+      "hash": "258fc494",
+      "size": 13549,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/login/toolbar_logo.533eb5cb.svg",
+      "hash": "533eb5cb",
+      "size": 4317,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/login/toolbar_tagline.2c4e94b4.svg",
+      "hash": "2c4e94b4",
+      "size": 11003,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/market/award.0743c291.svg",
+      "hash": "0743c291",
+      "size": 2108,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/market/chevron_white.ad4d3057.svg",
+      "hash": "ad4d3057",
+      "size": 336,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/market/explore_candles.bab95fcc.png",
+      "hash": "bab95fcc",
+      "size": 954250,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/market/explore_layers.fce3a051.png",
+      "hash": "fce3a051",
+      "size": 40026,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/market/plus.b11752a0.svg",
+      "hash": "b11752a0",
+      "size": 340,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/market/search.3c1fc610.svg",
+      "hash": "3c1fc610",
+      "size": 441,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/market/spark_base.ba99eff8.svg",
+      "hash": "ba99eff8",
+      "size": 382,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/market/spark_line.8174f861.svg",
+      "hash": "8174f861",
+      "size": 739,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/market/tab_market_filled.e34d9197.svg",
+      "hash": "e34d9197",
+      "size": 1024,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/notifications/check.23dc417e.svg",
+      "hash": "23dc417e",
+      "size": 430,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/notifications/chevron.1052a4fa.svg",
+      "hash": "1052a4fa",
+      "size": 316,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/notifications/down.39cb20c6.svg",
+      "hash": "39cb20c6",
+      "size": 607,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/notifications/filter.c6bfc2d5.svg",
+      "hash": "c6bfc2d5",
+      "size": 693,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/notifications/logo_comi.caede968.png",
+      "hash": "caede968",
+      "size": 7666,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/notifications/logo_fwry.d5fbdfab.png",
+      "hash": "d5fbdfab",
+      "size": 20520,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/notifications/logo_hrho.ffdd40e7.png",
+      "hash": "ffdd40e7",
+      "size": 14472,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/notifications/logo_swdy.825dbd32.png",
+      "hash": "825dbd32",
+      "size": 20661,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/notifications/logo_tmgh.c502043a.png",
+      "hash": "c502043a",
+      "size": 32309,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/notifications/shield.38531c97.svg",
+      "hash": "38531c97",
+      "size": 988,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/notifications/unread_dot.bc8c16f7.svg",
+      "hash": "bc8c16f7",
+      "size": 440,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/picker/bg_glow.c33550fc.png",
+      "hash": "c33550fc",
+      "size": 87234,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/picker/bg_wave.ab13ec58.png",
+      "hash": "ab13ec58",
+      "size": 710398,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/picker/splash_background.3857b028.png",
+      "hash": "3857b028",
+      "size": 1137,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/picker/splash_logo_dark.283bcced.png",
+      "hash": "283bcced",
+      "size": 16806,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/picker/splash_logo_light.283bcced.png",
+      "hash": "283bcced",
+      "size": 16806,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/profile/card_about.fc5be4e9.png",
+      "hash": "fc5be4e9",
+      "size": 104805,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/profile/card_move.83813fbb.png",
+      "hash": "83813fbb",
+      "size": 48559,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/profile/card_whats_new.58ab21f4.png",
+      "hash": "58ab21f4",
+      "size": 222048,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/profile/chevron.e94136ca.svg",
+      "hash": "e94136ca",
+      "size": 328,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/profile/close.0bafa4a8.svg",
+      "hash": "0bafa4a8",
+      "size": 324,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/profile/file.e98369f3.svg",
+      "hash": "e98369f3",
+      "size": 1034,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/profile/help.adf362e7.svg",
+      "hash": "adf362e7",
+      "size": 751,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/profile/logout.9e86e815.svg",
+      "hash": "9e86e815",
+      "size": 621,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/profile/receipt.7b06f5e7.svg",
+      "hash": "7b06f5e7",
+      "size": 676,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/profile/settings.359276ad.svg",
+      "hash": "359276ad",
+      "size": 4456,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/profile/user.642a66fd.svg",
+      "hash": "642a66fd",
+      "size": 752,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/stock/back.e9b502aa.svg",
+      "hash": "e9b502aa",
+      "size": 928,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/stock/bell_plus.9bc52e3d.svg",
+      "hash": "9bc52e3d",
+      "size": 931,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/stock/clock.faf79b12.svg",
+      "hash": "faf79b12",
+      "size": 474,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/stock/close.c724a08e.svg",
+      "hash": "c724a08e",
+      "size": 655,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/stock/logo_tmgh.f926390c.png",
+      "hash": "f926390c",
+      "size": 5263,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/stock/search.7349d27a.svg",
+      "hash": "7349d27a",
+      "size": 412,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/stock/star.0a7b8163.svg",
+      "hash": "0a7b8163",
+      "size": 368,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/stock/x.e9dfbc35.svg",
+      "hash": "e9dfbc35",
+      "size": 223,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/tx/cancelled.759519d2.svg",
+      "hash": "759519d2",
+      "size": 596,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/tx/cancelled_chip.0c2a14fb.svg",
+      "hash": "0c2a14fb",
+      "size": 464,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/tx/close.406647cf.svg",
+      "hash": "406647cf",
+      "size": 654,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/tx/completed.d890a61e.svg",
+      "hash": "d890a61e",
+      "size": 1639,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/tx/debit_card.0869e0de.svg",
+      "hash": "0869e0de",
+      "size": 886,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/tx/failed.139c77be.svg",
+      "hash": "139c77be",
+      "size": 2079,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/tx/info.4d694328.svg",
+      "hash": "4d694328",
+      "size": 347,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/tx/instapay.2566d8b9.png",
+      "hash": "2566d8b9",
+      "size": 48088,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/tx/pending.9e807b67.svg",
+      "hash": "9e807b67",
+      "size": 1532,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/tx/pending_blue.2f442387.svg",
+      "hash": "2f442387",
+      "size": 1532,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/tx/pending_gray.d8b52c01.svg",
+      "hash": "d8b52c01",
+      "size": 1532,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/wallet/arrow_down_to_line.2e5c93a6.svg",
+      "hash": "2e5c93a6",
+      "size": 2097,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/wallet/bank_cib.04edc64b.png",
+      "hash": "04edc64b",
+      "size": 12430,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/wallet/chevron.cbee295a.svg",
+      "hash": "cbee295a",
+      "size": 341,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/wallet/coins.fce3a051.png",
+      "hash": "fce3a051",
+      "size": 40026,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/wallet/egypt.007cb8d6.svg",
+      "hash": "007cb8d6",
+      "size": 1264,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/wallet/eye_off.696d71b6.svg",
+      "hash": "696d71b6",
+      "size": 1068,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/wallet/info.2ab6f589.svg",
+      "hash": "2ab6f589",
+      "size": 788,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/wallet/pay_bank.a8a71325.svg",
+      "hash": "a8a71325",
+      "size": 1656,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/wallet/pay_card.c14da78b.svg",
+      "hash": "c14da78b",
+      "size": 581,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/wallet/pay_cash.89139e05.svg",
+      "hash": "89139e05",
+      "size": 1339,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/wallet/pay_chevron.1727fef9.svg",
+      "hash": "1727fef9",
+      "size": 222,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/wallet/pay_phone.79f78081.svg",
+      "hash": "79f78081",
+      "size": 559,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/wallet/plus_square.a5327b74.svg",
+      "hash": "a5327b74",
+      "size": 863,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/wallet/status_failed.14758543.svg",
+      "hash": "14758543",
+      "size": 2102,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/wallet/status_minus.e33c6c2a.svg",
+      "hash": "e33c6c2a",
+      "size": 676,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/wallet/status_pending.2e4e5bd3.svg",
+      "hash": "2e4e5bd3",
+      "size": 1555,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/wallet/tab_home_outline.75c0c9a6.svg",
+      "hash": "75c0c9a6",
+      "size": 2707,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/wallet/tab_market.def0f702.svg",
+      "hash": "def0f702",
+      "size": 2369,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/wallet/tab_wallet_filled.c3cabc7a.svg",
+      "hash": "c3cabc7a",
+      "size": 2196,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/fonts/MaterialIcons-Regular.f46d30fe.otf",
+      "hash": "f46d30fe",
+      "size": 2288,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/packages/cupertino_icons/assets/CupertinoIcons.9d8d1c5e.ttf",
+      "hash": "9d8d1c5e",
+      "size": 844,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/packages/material_ui/shaders/ink_sparkle.2dca5ab9.frag",
+      "hash": "2dca5ab9",
+      "size": 8890,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/shaders/ink_sparkle.2dca5ab9.frag",
+      "hash": "2dca5ab9",
+      "size": 8890,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/shaders/stretch_effect.ab412f07.frag",
+      "hash": "ab412f07",
+      "size": 6737,
+      "urlHashed": true
+    },
+    {
+      "url": "favicon.png",
+      "hash": "f73b3430",
+      "size": 2891,
+      "urlHashed": false
+    },
+    {
+      "url": "flutter.js",
+      "hash": "d2e7708f",
+      "size": 13169,
+      "urlHashed": false
+    },
+    {
+      "url": "flutter_bootstrap.js",
+      "hash": "27650c71",
+      "size": 14988,
+      "urlHashed": false
+    },
+    {
+      "url": "icons/Icon-192.png",
+      "hash": "5faeee2b",
+      "size": 8544,
+      "urlHashed": false
+    },
+    {
+      "url": "icons/Icon-512.png",
+      "hash": "777e3294",
+      "size": 26336,
+      "urlHashed": false
+    },
+    {
+      "url": "icons/Icon-maskable-192.png",
+      "hash": "e0a0e486",
+      "size": 13463,
+      "urlHashed": false
+    },
+    {
+      "url": "icons/Icon-maskable-512.png",
+      "hash": "5a50644e",
+      "size": 44383,
+      "urlHashed": false
+    },
+    {
+      "url": "icons/apple-touch-icon.png",
+      "hash": "d128f839",
+      "size": 16917,
+      "urlHashed": false
+    },
+    {
+      "url": "index.html",
+      "hash": "593e5dcb",
+      "size": 15726,
+      "urlHashed": false
+    },
+    {
+      "url": "main.dart.4871da83.js",
+      "hash": "4871da83",
+      "size": 3354168,
+      "urlHashed": true
+    },
+    {
+      "url": "manifest.json",
+      "hash": "27dc0317",
+      "size": 902,
+      "urlHashed": false
+    },
+    {
+      "url": "splash/img/dark-1x.png",
+      "hash": "9cc62520",
+      "size": 8932,
+      "urlHashed": false
+    },
+    {
+      "url": "splash/img/dark-2x.png",
+      "hash": "283bcced",
+      "size": 16806,
+      "urlHashed": false
+    },
+    {
+      "url": "splash/img/dark-3x.png",
+      "hash": "87e17956",
+      "size": 25685,
+      "urlHashed": false
+    },
+    {
+      "url": "splash/img/dark-4x.png",
+      "hash": "84a10560",
+      "size": 33077,
+      "urlHashed": false
+    },
+    {
+      "url": "splash/img/light-1x.png",
+      "hash": "9cc62520",
+      "size": 8932,
+      "urlHashed": false
+    },
+    {
+      "url": "splash/img/light-2x.png",
+      "hash": "283bcced",
+      "size": 16806,
+      "urlHashed": false
+    },
+    {
+      "url": "splash/img/light-3x.png",
+      "hash": "87e17956",
+      "size": 25685,
+      "urlHashed": false
+    },
+    {
+      "url": "splash/img/light-4x.png",
+      "hash": "84a10560",
+      "size": 33077,
+      "urlHashed": false
+    },
+    {
+      "url": "splash/img/light-background.png",
+      "hash": "3857b028",
+      "size": 1137,
+      "urlHashed": false
+    },
+    {
+      "url": "version.json",
+      "hash": "af27d53a",
+      "size": 92,
+      "urlHashed": false
+    }
+  ]
+}
